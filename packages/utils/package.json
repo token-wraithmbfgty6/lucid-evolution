@@ -21,6 +21,7 @@
   "devDependencies": {
     "@dcspark/cardano-multiplatform-lib-nodejs": "^5.1.0",
     "@anastasia-labs/plutus": "workspace:*",
+    "@anastasia-labs/core-utils": "workspace:*",
     "@anastasia-labs/core-types": "workspace:*",
     "@anastasia-labs/bip39": "workspace:*",
     "@anastasia-labs/crc8": "workspace:*",
